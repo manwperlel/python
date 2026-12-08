@@ -63,14 +63,13 @@ def new_carta ():
 
 def carta_figura():
     figura = random.choice(carta_figura_random)
-    print(figura)
     return figura
 
 
 def as_valor():
     while True:
         try:
-            print("TE SALIO UN AS!")
+            print("\n\n\n\nTE SALIO UN AS!")
             print("cuanto va a valer?")
             print("presione 1 para que valga 1")
             print("presione 2 para que valga 11\n\n")
@@ -125,7 +124,7 @@ dealer_carta()
 total = sum(numero_mano)
 total_dealer = sum(numero_mano_dealer)
 
-print(f"mano actual:{mano}")
+print(f"\n\nmano actual:{mano}")
 print(f"suma total de los valores es {total}\n")
 print(f"mano del dealer:{mano_dealer}")
 print(f"suma total del delaer:{total_dealer}\n\n")
